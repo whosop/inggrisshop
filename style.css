@@ -1642,6 +1642,44 @@ h1, h2, h3, h4, h5, h6 {
   margin-bottom: 1rem;
 }
 
+/* Project Description Styles */
+.project-category {
+  color: var(--secondary) !important;
+  font-size: 0.85rem !important;
+  font-weight: 600 !important;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 0.5rem !important;
+  margin-top: 0.5rem !important;
+}
+
+.project-role,
+.project-tools {
+  color: var(--dark-text) !important;
+  font-size: 0.9rem !important;
+  line-height: 1.5 !important;
+  margin-bottom: 0.4rem !important;
+}
+
+.project-role strong,
+.project-tools strong {
+  color: var(--primary);
+  font-weight: 600;
+}
+
+.project-result {
+  color: var(--light-text) !important;
+  font-size: 0.95rem !important;
+  line-height: 1.7 !important;
+  margin-bottom: 1.2rem !important;
+  text-align: justify;
+}
+
+.project-result strong {
+  color: var(--primary);
+  font-weight: 600;
+}
+
 .portfolio-tags {
   display: flex;
   flex-wrap: wrap;
