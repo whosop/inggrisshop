@@ -1654,17 +1654,23 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .project-role,
-.project-tools {
+.project-tools,
+.project-result {
   color: var(--dark-text) !important;
   font-size: 0.9rem !important;
   line-height: 1.5 !important;
-  margin-bottom: 0.4rem !important;
+  margin-bottom: 0.6rem !important;
+  display: block;
 }
 
 .project-role strong,
-.project-tools strong {
+.project-tools strong,
+.project-result strong {
   color: var(--primary);
   font-weight: 600;
+  display: inline-block;
+  margin-bottom: 0;
+  margin-right: 0.3rem;
 }
 
 .project-result {
@@ -1673,11 +1679,6 @@ h1, h2, h3, h4, h5, h6 {
   line-height: 1.7 !important;
   margin-bottom: 1.2rem !important;
   text-align: justify;
-}
-
-.project-result strong {
-  color: var(--primary);
-  font-weight: 600;
 }
 
 .portfolio-tags {
